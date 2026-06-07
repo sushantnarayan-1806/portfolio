@@ -1,0 +1,354 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sushant Narayan | Portfolio</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:white;
+            line-height:1.6;
+        }
+
+        /* Navbar */
+
+        nav{
+            width:100%;
+            background:#111827;
+            padding:20px 40px;
+            position:fixed;
+            top:0;
+            z-index:1000;
+        }
+
+        nav ul{
+            display:flex;
+            justify-content:flex-end;
+            gap:25px;
+            list-style:none;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav ul li a:hover{
+            color:#38bdf8;
+        }
+
+        /* Hero Section */
+
+        .hero{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            text-align:center;
+            padding:120px 20px 50px;
+        }
+
+        .hero img{
+            width:200px;
+            height:280px;
+            object-fit:cover;
+            border-radius:50%;
+            border:5px solid #38bdf8;
+            margin-bottom:25px;
+        }
+
+        .hero h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero h2{
+            font-size:24px;
+            color:#38bdf8;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            max-width:750px;
+            font-size:18px;
+        }
+
+        /* Sections */
+
+        section{
+            padding:90px 10%;
+        }
+
+        section h2{
+            font-size:35px;
+            margin-bottom:25px;
+            color:#38bdf8;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:25px;
+            border-radius:15px;
+            margin-bottom:20px;
+        }
+
+        ul{
+            padding-left:20px;
+        }
+
+        li{
+            margin-bottom:10px;
+        }
+
+        /* Project Box */
+
+        .project-box{
+            background:#1e293b;
+            padding:25px;
+            border-radius:15px;
+        }
+
+        /* Contact */
+
+        .contact-links a{
+            display:inline-block;
+            margin:10px;
+            padding:12px 20px;
+            background:#38bdf8;
+            color:black;
+            text-decoration:none;
+            border-radius:10px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .contact-links a:hover{
+            background:white;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#111827;
+        }
+
+        /* Responsive */
+
+        @media(max-width:768px){
+
+            .hero h1{
+                font-size:35px;
+            }
+
+            .hero h2{
+                font-size:20px;
+            }
+
+            nav ul{
+                justify-content:center;
+                flex-wrap:wrap;
+            }
+
+            .hero img{
+                width:145px;
+                height: 200px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+
+        <img src="my profile.jpeg" alt="Sushant Narayan">
+
+        <h1>Sushant Narayan</h1>
+
+        <h2>Frontend Developer | BCA Graduate | Full Stack Learner</h2>
+
+        <p>
+            Welcome to my portfolio. I am a BCA graduate and an aspiring web developer
+            currently learning HTML, CSS, JavaScript, React, and Full Stack Development.
+            I enjoy building modern websites and improving my development skills every day.
+        </p>
+
+    </section>
+
+    <!-- About -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <div class="card">
+
+            <p>
+                Hi, I am Sushant Narayan. I completed my Bachelor of Computer Applications (BCA) in 2025.
+                I am currently focused on improving my frontend and full stack development skills.
+                As a fresher, I am passionate about learning new technologies and creating responsive
+                and user-friendly websites.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Education -->
+
+    <section id="education">
+
+        <h2>Education</h2>
+
+        <div class="card">
+
+            <ul>
+                <li><b>Bachelor of Computer Applications (BCA)</b> - Completed in 2025</li>
+
+                <li>Currently learning Full Stack Web Development</li>
+
+                <li>Learning technologies such as HTML, CSS, JavaScript, React, Node.js, and MongoDB</li>
+
+                <li>Focused on improving problem-solving and frontend design skills</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- Experience -->
+
+    <section id="experience">
+
+        <h2>Experience</h2>
+
+        <div class="card">
+
+            <p>
+                I am a fresher currently building my skills in web development.
+                Although I do not have professional industry experience yet,
+                I am actively working on personal projects to improve my practical knowledge.
+            </p>
+
+            <br>
+
+            <ul>
+                <li>Created a personal portfolio website using HTML and CSS</li>
+
+                <li>Learning responsive web design and modern UI development</li>
+
+                <li>Currently working on a bike selling website project</li>
+
+                <li>Continuously improving my frontend and backend development skills</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="project-box">
+
+            <h3>Portfolio Website</h3>
+
+            <p>
+                Designed and developed a responsive personal portfolio website
+                using HTML and CSS.
+            </p>
+
+            <br>
+
+            <h3>Bike Selling Website (In Progress)</h3>
+
+            <p>
+                Currently working on a bike selling website project to improve
+                my frontend design and development skills.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <div class="card">
+
+            <p><b>Email:</b> sushantshrivastav123@gmail.com</p>
+
+            <p><b>Phone:</b> +91 9693131558</p>
+
+            <p><b>LinkedIn:</b> linkedin.com/in/sushant-narayan-5bb06a395</p>
+
+            <p><b>GitHub:</b> github.com/sushantnarayan-1806</p>
+
+            <br>
+
+            <div class="contact-links">
+
+                <a href="mailto:sushantshrivastav123@gmail.com">Email</a>
+
+                <a href="https://wa.me/919693131558">WhatsApp</a>
+
+                <a href="https://github.com/sushantnarayan-1806" target="_blank">GitHub</a>
+
+                <a href="https://www.linkedin.com/in/sushant-narayan-5bb06a395/" target="_blank">LinkedIn</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Sushant Narayan | All Rights Reserved</p>
+
+    </footer>
+
+</body>
+</html>
+```
